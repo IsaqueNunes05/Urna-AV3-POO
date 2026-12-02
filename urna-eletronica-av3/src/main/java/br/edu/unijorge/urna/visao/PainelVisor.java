@@ -4,6 +4,8 @@
  */
 package br.edu.unijorge.urna.visao;
 
+import java.awt.Image;
+import java.net.URL;
 import br.edu.unijorge.urna.modelo.Candidato;
 import br.edu.unijorge.urna.modelo.Cargo;
 import java.awt.BorderLayout;
@@ -120,7 +122,7 @@ public class PainelVisor extends JPanel {
                 + " - " + candidato.obterPartido().obterNome());
         rotuloAviso.setForeground(new Color(0, 120, 0));
         rotuloAviso.setText("CANDIDATO SELECIONADO");
-        rotuloFoto.setIcon(gerarRetratoCandidato(candidato));
+        rotuloFoto.setIcon(carregarFotoCandidato(candidato));
         rotuloFoto.setVisible(true);
     }
 
@@ -187,7 +189,22 @@ public class PainelVisor extends JPanel {
         painelDigitos.repaint();
     }
 
-    private ImageIcon gerarRetratoCandidato(Candidato candidato) {
+    private ImageIcon carregarFotoCandidato(Candidato candidato) {
+        String caminhoFoto = candidato.obterCaminhoFoto();
+        if (caminhoFoto != null && !caminhoFoto.isEmpty()) {
+            String caminhoNormalizado = caminhoFoto.startsWith("/") ? caminhoFoto : "/" + caminhoFoto;
+            URL recursoImagem = getClass().getResource(caminhoNormalizado);
+            if (recursoImagem != null) {
+                ImageIcon iconeOriginal = new ImageIcon(recursoImagem);
+                Image imagemRedimensionada = iconeOriginal.getImage()
+                        .getScaledInstance(130, 160, Image.SCALE_SMOOTH);
+                return new ImageIcon(imagemRedimensionada);
+            }
+        }
+        return gerarRetratoPadrao(candidato);
+    }
+
+    private ImageIcon gerarRetratoPadrao(Candidato candidato) {
         BufferedImage imagem = new BufferedImage(130, 160, BufferedImage.TYPE_INT_RGB);
         Graphics2D pincel = imagem.createGraphics();
         pincel.setColor(new Color(45, 85, 130));

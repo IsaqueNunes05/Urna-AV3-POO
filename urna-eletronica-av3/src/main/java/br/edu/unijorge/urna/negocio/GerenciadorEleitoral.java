@@ -194,31 +194,32 @@ public class GerenciadorEleitoral implements ServicoEleitoral {
         Partido partidoGodOfWar = new Partido(95, "Partido God of War", "PGow");
 
         // Candidatos a Vereador
-        repositorio.salvarCandidato(new Candidato("91001", "Link", partidoZelda, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("91002", "Ganondorf", partidoZelda, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("91003", "Impa", partidoZelda, Cargo.VEREADOR, ""));
+        // Candidatos a Vereador
+        repositorio.salvarCandidato(new Candidato("91001", "Link", partidoZelda, Cargo.VEREADOR, "/imagens/link.png"));
+        repositorio.salvarCandidato(new Candidato("91002", "Ganondorf", partidoZelda, Cargo.VEREADOR, "/imagens/ganondorf.png"));
+        repositorio.salvarCandidato(new Candidato("91003", "Impa", partidoZelda, Cargo.VEREADOR, "/imagens/impa.png"));
 
-        repositorio.salvarCandidato(new Candidato("92001", "Blinky", partidoPacman, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("92002", "Pinky", partidoPacman, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("92003", "Inky", partidoPacman, Cargo.VEREADOR, ""));
+        repositorio.salvarCandidato(new Candidato("92001", "Blinky", partidoPacman, Cargo.VEREADOR, "/imagens/blinky.png"));
+        repositorio.salvarCandidato(new Candidato("92002", "Pinky", partidoPacman, Cargo.VEREADOR, "/imagens/pinky.png"));
+        repositorio.salvarCandidato(new Candidato("92003", "Inky", partidoPacman, Cargo.VEREADOR, "/imagens/inky.png"));
 
-        repositorio.salvarCandidato(new Candidato("93001", "Sans", partidoUndertale, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("93002", "Papyrus", partidoUndertale, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("93003", "Frisk", partidoUndertale, Cargo.VEREADOR, ""));
+        repositorio.salvarCandidato(new Candidato("93001", "Sans", partidoUndertale, Cargo.VEREADOR, "/imagens/sans.png"));
+        repositorio.salvarCandidato(new Candidato("93002", "Papyrus", partidoUndertale, Cargo.VEREADOR, "/imagens/papyrus.png"));
+        repositorio.salvarCandidato(new Candidato("93003", "Frisk", partidoUndertale, Cargo.VEREADOR, "/imagens/frisk.png"));
 
-        repositorio.salvarCandidato(new Candidato("94001", "Tommy Vercetti", partidoGrandTheftAuto, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("94002", "Jason", partidoGrandTheftAuto, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("94003", "Trevor Philips", partidoGrandTheftAuto, Cargo.VEREADOR, ""));
+        repositorio.salvarCandidato(new Candidato("94001", "Tommy Vercetti", partidoGrandTheftAuto, Cargo.VEREADOR, "/imagens/tommy.png"));
+        repositorio.salvarCandidato(new Candidato("94002", "Jason", partidoGrandTheftAuto, Cargo.VEREADOR, "/imagens/jason.png"));
+        repositorio.salvarCandidato(new Candidato("94003", "Trevor Philips", partidoGrandTheftAuto, Cargo.VEREADOR, "/imagens/trevor.png"));
 
-        repositorio.salvarCandidato(new Candidato("95001", "Atreus", partidoGodOfWar, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("95002", "Atena", partidoGodOfWar, Cargo.VEREADOR, ""));
-        repositorio.salvarCandidato(new Candidato("95003", "Mimir", partidoGodOfWar, Cargo.VEREADOR, ""));
+        repositorio.salvarCandidato(new Candidato("95001", "Atreus", partidoGodOfWar, Cargo.VEREADOR, "/imagens/atreus.png"));
+        repositorio.salvarCandidato(new Candidato("95002", "Atena", partidoGodOfWar, Cargo.VEREADOR, "/imagens/freya.png"));
+        repositorio.salvarCandidato(new Candidato("95003", "Mimir", partidoGodOfWar, Cargo.VEREADOR, "/imagens/mimir.png"));
 
         // Candidatos a Prefeito
-        repositorio.salvarCandidato(new Candidato("91", "Princesa Zelda", partidoZelda, Cargo.PREFEITO, ""));
-        repositorio.salvarCandidato(new Candidato("92", "Pac-Man", partidoPacman, Cargo.PREFEITO, ""));
-        repositorio.salvarCandidato(new Candidato("93", "Toriel", partidoUndertale, Cargo.PREFEITO, ""));
-        repositorio.salvarCandidato(new Candidato("94", "Carl Johnson (CJ)", partidoGrandTheftAuto, Cargo.PREFEITO, ""));
-        repositorio.salvarCandidato(new Candidato("95", "Kratos", partidoGodOfWar, Cargo.PREFEITO, ""));
+        repositorio.salvarCandidato(new Candidato("91", "Princesa Zelda", partidoZelda, Cargo.PREFEITO, "/imagens/zelda.png"));
+        repositorio.salvarCandidato(new Candidato("92", "Pac-Man", partidoPacman, Cargo.PREFEITO, "/imagens/pac.png"));
+        repositorio.salvarCandidato(new Candidato("93", "Toriel", partidoUndertale, Cargo.PREFEITO, "/imagens/toriel.png"));
+        repositorio.salvarCandidato(new Candidato("94", "Carl Johnson (CJ)", partidoGrandTheftAuto, Cargo.PREFEITO, "/imagens/cj.png"));
+        repositorio.salvarCandidato(new Candidato("95", "Kratos", partidoGodOfWar, Cargo.PREFEITO, "/imagens/kratos.png"));
     }
 }
